@@ -240,6 +240,7 @@ div.extph .eng{font-size:11px;color:var(--muted)}div.extph a{color:var(--ink-2)}
 .legend button{display:flex;gap:8px;align-items:baseline;border:0;background:none;padding:3px 0;cursor:pointer;text-align:left}
 .legend button:hover b{color:var(--shu)}
 .legend .n{font-family:var(--f-mono);font-size:11px;color:var(--shu);min-width:18px}
+.legend .n.rc{min-width:20px;width:20px;height:20px;border-radius:50%;color:#fff;display:inline-grid;place-items:center;align-self:center;font:700 11.5px/1 var(--f-serif,serif)}   /* 观景列车：编号圆标与总图上的颜色一致（v2.22） */
 .legend b{font-weight:500}
 
 /* photo */
@@ -637,7 +638,7 @@ body{color:var(--text)}
 .apday .vmini{align-self:flex-start;width:fit-content;margin:1px 0 2px}
 .vmini{display:inline-block;margin-left:6px;font:600 10.5px var(--f-body);color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:0 6px;transform:rotate(-4deg)}
 .mine{margin:14px 0 6px;padding:0;border:0;background:none}
-button.addtrip{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;border:0;border-radius:10px;background:var(--ink);color:#fff;padding:12px 16px;cursor:pointer;font-family:var(--f-body)}
+button.addtrip{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;border:0;border-radius:10px;background:var(--ink);color:var(--page);padding:12px 16px;cursor:pointer;font-family:var(--f-body)}
 button.addtrip b{font-size:16px;font-weight:700;letter-spacing:.04em}
 button.addtrip small{font-size:12px;opacity:.82}
 button.addtrip:hover{filter:brightness(1.12)}
@@ -648,7 +649,7 @@ button.addtrip:hover{filter:brightness(1.12)}
 .tadded .tab{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .mbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 0;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .mbar .mt{border:1px solid var(--line);background:var(--page);color:var(--ink);border-radius:99px;padding:3px 12px;font-size:13px;cursor:pointer}
-.mbar .mt.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.mbar .mt.on{background:var(--ink);border-color:var(--ink);color:var(--page)}
 .mbar .mt.fav i{font-style:normal;color:var(--accent)}
 .mbar .mt.fav.on i{color:#fff}
 .utag{display:inline-flex;align-items:center;gap:3px;background:var(--shu-soft);color:var(--ink);border-radius:99px;padding:2px 9px;font-size:12.5px;border:0}
@@ -657,8 +658,8 @@ button.addtrip:hover{filter:brightness(1.12)}
 .madd2{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 0}
 .madd2 input{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:inherit;font-size:13.5px;background:var(--page);color:var(--ink);min-width:0;flex:1 1 180px}
 .madd2 .msug{display:flex;flex-wrap:wrap;gap:5px;flex-basis:100%}
-.btn.pri{background:var(--ink);border-color:var(--ink);color:#fff}
-.fchip.on{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.btn.pri{background:var(--ink);border-color:var(--ink);color:var(--page)}
+.fchip.on{background:var(--ink)!important;border-color:var(--ink)!important;color:var(--page)!important}
 .fchip.off{opacity:.38;cursor:default;pointer-events:none}
 /* 底部弹层 */
 body.ts-on{overflow:hidden}
@@ -669,7 +670,7 @@ body.ts-on{overflow:hidden}
 .tshead{display:flex;flex-direction:column;gap:1px;margin-bottom:8px}.tshead b{font:700 18px var(--f-display);color:var(--ink)}.tshead span{font-size:12.5px;color:var(--muted)}
 .tsstep{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin:2px 0 12px}
 .tsstep span{padding:2px 10px;border-radius:99px;border:1px solid var(--line)}
-.tsstep span.on{background:var(--ink);border-color:var(--ink);color:#fff}.tsstep span.done{color:var(--ink);border-color:var(--ink)}
+.tsstep span.on{background:var(--ink);border-color:var(--ink);color:var(--page)}.tsstep span.done{color:var(--ink);border-color:var(--ink)}
 .tsstep i{flex:0 0 26px;height:1px;background:var(--line)}
 .tcards{display:grid;gap:8px}
 .tcard{display:grid;grid-template-columns:1fr auto;gap:0 10px;text-align:left;border:1px solid var(--line);background:var(--page);border-radius:10px;padding:10px 12px;cursor:pointer;color:var(--ink)}
@@ -689,7 +690,7 @@ body.ts-on{overflow:hidden}
 .cd small{font-size:9.5px;color:var(--ink-2);white-space:nowrap;line-height:1.3;position:relative;z-index:1}
 .cd.inr::before{content:"";position:absolute;left:0;right:0;top:4px;height:28px;background:var(--shu-soft)}
 .cd.inr.rs::before{left:12%;border-radius:7px 0 0 7px}.cd.inr.re::before{right:12%;border-radius:0 7px 7px 0}.cd.inr.rs.re::before{border-radius:7px}
-.cd.sel b{background:var(--ink);color:#fff}
+.cd.sel b{background:var(--ink);color:var(--page)}
 .cd.today b{box-shadow:inset 0 0 0 1px var(--accent)}
 .tstip{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--shu-soft);color:var(--ink);font-size:13.5px;font-weight:600}
 .tstip.mute{background:none;border:1px dashed var(--line);color:var(--muted);font-weight:400}
@@ -775,6 +776,7 @@ figure.nolab .labs{display:none}
 .lks-code button{border:0;border-radius:10px;padding:0 16px;background:var(--shu);color:var(--page);font:inherit;font-weight:700;cursor:pointer}.lks-code button:disabled{opacity:.6}
 .lks-err{min-height:1.4em;margin:6px 0 0;font-size:13px;color:var(--accent)}
 .bkupd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:40;background:#1F2B45;color:#fff;font:13px/1.4 system-ui,sans-serif;padding:7px 14px;border-radius:999px}
+.bkupd button{margin-left:8px;border:0;border-radius:999px;background:#fff;color:#1F2B45;font:600 12.5px/1 system-ui,sans-serif;padding:5px 10px;cursor:pointer}
 .lks-ok{display:block;width:100%;padding:10px;border:1px solid var(--line);border-radius:12px;background:none;color:inherit;font:inherit;cursor:pointer}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lks-buy{background:#C9D3E6;color:#1E3054}}
 :root[data-theme="dark"] .lks-buy{background:#C9D3E6;color:#1E3054}
@@ -1207,8 +1209,13 @@ function vmMount(host,D,opt){
   const L={};for(const k in D.layers)L[k]=k==="contL"?D.layers[k]:D.layers[k].map(f=>Array.isArray(f[0])?f.map(dec):dec(f));   /* contL 是 [x 米, y 米, 海拔]，不是编码路径 */
   const LAB=(D.labels||[]).map(l=>({x:l[0]*G,y:l[1]*G,t:l[2],k:l[3],v:l[4]}));
   /* 子景点：只用书里有的条目；父条目在缩小时单独显示 */
-  const par=D.parent,pk=KO[par.id]||opt.key;
+  const par=D.parent,pk=opt.key&&NODES[opt.key]?opt.key:(KO[par.id]||opt.key);   /* 分组节点可沿用上级的图（vmalias），以本页节点为准 */
   const kids=(D.spots||[]).map(s=>({...s,key:KO[s.id]})).filter(s=>s.key&&NODES[s.key]).map(s=>({...s,t:NODES[s.key].n,line:s.line?s.line.map(dec):null}));if(D.rcol){let ri=0;for(const s of kids)if(s.line)s.rc=D.rcol[ri++%D.rcol.length]}
+  /* 线路总图（v2.22）：子项节点自带颜色（col）的线路，按各自颜色画，线上放编号圆标，起终点用白圈标出并注站名；不画插图 */
+  const PN0=NODES[pk],RT=kids.some(s=>s.line&&NODES[s.key].col);
+  if(RT)for(const s of kids){const N=NODES[s.key];if(!s.line||!N.col)continue;s.rc=N.col;s.num=N.parent&&N.parent.c?N.parent.c.indexOf(N)+1:0;s.ends=N.ends||[];
+    const seg=s.line.reduce((a,b)=>b.length>a.length?b:a);const cum=[0];for(let i=2;i<seg.length;i+=2)cum.push(cum[cum.length-1]+Math.hypot(seg[i]-seg[i-2],seg[i+1]-seg[i-1]));
+    s.at=f=>{const L=cum[cum.length-1]*f;let i=cum.findIndex(v=>v>=L);if(i<1)i=1;const t=(L-cum[i-1])/((cum[i]-cum[i-1])||1);return [seg[2*i-2]+(seg[2*i]-seg[2*i-2])*t,seg[2*i-1]+(seg[2*i+1]-seg[2*i-1])*t]}}
   const pxy=par.xy||(kids.length?[kids.reduce((a,s)=>a+s.x,0)/kids.length,kids.reduce((a,s)=>a+s.y,0)/kids.length]:[D.w/2,D.h/2]);
   /* 行程地图模式（opt.plan：[{c:颜色, p:[[节点键,纬度,经度],…]}，每天一组）：不显示本图的子项，只画行程点和当天的连线 */
   const PKX=111320*Math.cos((D.bbox[0]+D.bbox[2])/2*Math.PI/180),PLS=opt.plan?opt.plan.map((d,i)=>({c:d.c,n:i+1,pts:d.p.filter(q=>NODES[q[0]]).map((q,j)=>({key:q[0],id:(typeof NID!=="undefined"?NID[q[0]]:q[0]),x:(q[2]-D.bbox[1])*PKX,y:(q[1]-D.bbox[0])*110540,t:NODES[q[0]].n,o:"",lod:"de",pc:d.c,pn:i+1,pj:j+1}))})):null;
@@ -1217,7 +1224,8 @@ function vmMount(host,D,opt){
   const FIL=SP.some(s=>stOf(s));
   const Z_OV=D.zov!=null?D.zov:620;let W=0,H=0,dpr=1,sc=0,tx=0,ty=0,hits=[],css={},sel=opt.focus?SP.find(s=>s.key===opt.focus&&s.lod==="de")||null:null,mode="transit",hinted=false;
   const readCss=()=>{const s=getComputedStyle(host);for(const k of ["land","grounds","forest","bldg","bedge","bshadow","foot","tree","vign","card","navy","text","muted","water","wedge","park","pedge","road","rcase","lab","halo","line","major"])css[k]=s.getPropertyValue("--vm-"+k).trim()};
-  const fit=()=>{if(PLS&&SP.length){const xs=SP.map(s=>s.x),ys=SP.map(s=>s.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),pw=Math.max(x1-x0,1500),ph=Math.max(y1-y0,1500);sc=Math.min(W/(pw*1.45),(H-60)/(ph*1.3));tx=W/2-(x0+x1)/2*sc;ty=(H-24)/2+(y0+y1)/2*sc;return}sc=Math.min(W/D.w,H/D.h)*1.15;tx=(W-D.w*sc)/2;ty=(H+D.h*sc)/2;if(sel){sc=Z_OV?Math.max(sc,Z_OV/1000*1.25):sc*2.2;tx=W/2-sel.x*sc;ty=H/2+sel.y*sc}};
+  const fit=()=>{if(PLS&&SP.length){const xs=SP.map(s=>s.x),ys=SP.map(s=>s.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),pw=Math.max(x1-x0,1500),ph=Math.max(y1-y0,1500);sc=Math.min(W/(pw*1.45),(H-60)/(ph*1.3));tx=W/2-(x0+x1)/2*sc;ty=(H-24)/2+(y0+y1)/2*sc;return}if(RT){const ls=(sel&&sel.line?[sel]:kids.filter(s=>s.num)).flatMap(s=>s.line);let x0=1e12,y0=1e12,x1=-1e12,y1=-1e12;for(const a of ls){x0=Math.min(x0,a.bb[0]);y0=Math.min(y0,a.bb[1]);x1=Math.max(x1,a.bb[2]);y1=Math.max(y1,a.bb[3])}
+    const pw=Math.max(x1-x0,20000),ph=Math.max(y1-y0,20000);sc=Math.min((W-70)/pw,(H-90)/ph);if(sel)sc=Math.min(sc,Math.min(W/D.w,H/D.h)*3);tx=W/2-(x0+x1)/2*sc;ty=H/2+(y0+y1)/2*sc;return}sc=Math.min(W/D.w,H/D.h)*1.15;tx=(W-D.w*sc)/2;ty=(H+D.h*sc)/2;if(sel){sc=Z_OV?Math.max(sc,Z_OV/1000*1.25):sc*2.2;tx=W/2-sel.x*sc;ty=H/2+sel.y*sc}};
   let VB=[0,0,0,0];const setVB=()=>{VB=[(-tx)/sc,(ty-H)/sc,(W-tx)/sc,ty/sc]};
   let AX=1,BX=0,BY=0;   // 上级地图的坐标换算到本图（同为等距投影，只差比例和平移）
   const path=(a,close)=>{const b=a.bb;if(b&&(AX*b[2]+BX<VB[0]||AX*b[0]+BX>VB[2]||b[3]+BY<VB[1]||b[1]+BY>VB[3]))return;ctx.moveTo((AX*a[0]+BX)*sc+tx,ty-(a[1]+BY)*sc);for(let i=2;i<a.length;i+=2)ctx.lineTo((AX*a[i]+BX)*sc+tx,ty-(a[i+1]+BY)*sc);if(close)ctx.closePath()};
@@ -1315,8 +1323,20 @@ function vmMount(host,D,opt){
     const boxes=[],hit=b=>boxes.some(o=>!(b[2]<o[0]||o[2]<b[0]||b[3]<o[1]||o[3]<b[1]));
     const ov=z<Z_OV&&!sel&&!FIL,shown=PLS?[]:SP.filter(s=>(ov?s.lod==="ov":s.lod==="de"||!kids.length)&&stOf(s)!=="hide");
     for(const s of shown){const X=s.x*sc+tx,Y=ty-s.y*sc;boxes.push([X-6,Y-6,X+6,Y+6])}hits=[];
-    if(!ov)for(const s of shown)if(s.line){const on=sel===s;ctx.globalAlpha=stOf(s)==="fade"||(typeof LOCKED==="function"&&LOCKED(s.key))?0.3:1;lines(s.line,css.card,Math.max(6,7*kf));lines(s.line,s.rc||css.navy,Math.max(3,(on?5:4)*kf))}ctx.globalAlpha=1;
+    const fadeOf=s=>stOf(s)==="fade"||(typeof LOCKED==="function"&&LOCKED(s.key))||(RT&&sel&&sel.rc&&sel!==s);
+    if(!ov)for(const s of [...shown].sort((a,b)=>fadeOf(b)-fadeOf(a)))if(s.line){const on=sel===s,fd=fadeOf(s),gr=RT&&fd&&sel&&sel.rc;ctx.globalAlpha=gr?0.55:fd?0.3:1;lines(s.line,css.card,Math.max(6,(on&&RT?9:7)*kf));lines(s.line,gr?css.muted:(s.rc||css.navy),Math.max(3,(on?(RT?6:5):4)*kf))}ctx.globalAlpha=1;
+    if(RT&&!ov){const rs=shown.filter(s=>s.num).sort((a,b)=>fadeOf(b)-fadeOf(a)),seen=new Map();   // 起终点：同名车站只画一次
+      for(const s of rs){ctx.globalAlpha=fadeOf(s)?0.3:1;for(const [nm,la,lo] of s.ends){const [x,y]=toXY(la,lo),X=x*sc+tx,Y=ty-y*sc;ctx.beginPath();ctx.arc(X,Y,5.5,0,7);ctx.fillStyle="#fff";ctx.fill();ctx.lineWidth=2.4;ctx.strokeStyle=fadeOf(s)&&sel&&sel.rc?css.muted:s.rc;ctx.stroke();boxes.push([X-7,Y-7,X+7,Y+7]);if(!fadeOf(s)||!seen.has(nm))seen.set(nm,[X,Y,fadeOf(s)])}}
+      const bs=[];for(const s of rs){const fd=fadeOf(s);ctx.globalAlpha=fd?0.3:1;let P=null;for(const f of [0.5,0.42,0.58,0.34,0.66,0.26,0.74])(()=>{if(P)return;const [x,y]=s.at(f),X=x*sc+tx,Y=ty-y*sc;if(bs.some(([a,b])=>Math.hypot(a-X,b-Y)<30))return;P=[X,Y]})();if(!P){const [x,y]=s.at(0.5);P=[x*sc+tx,ty-y*sc]}
+        const [X,Y]=P,r=sel===s?14:12;bs.push(P);ctx.beginPath();ctx.arc(X,Y,r+2,0,7);ctx.fillStyle="#fff";ctx.fill();ctx.beginPath();ctx.arc(X,Y,r,0,7);ctx.fillStyle=fd&&sel&&sel.rc?css.muted:s.rc;ctx.fill();
+        ctx.fillStyle="#fff";ctx.font=`700 ${r+1}px "Noto Serif SC","Songti SC",serif`;const t=String(s.num),w=ctx.measureText(t).width;ctx.fillText(t,X-w/2,Y+r*0.38);boxes.push([X-r-2,Y-r-2,X+r+2,Y+r+2]);hits.push([X-r-4,Y-r-4,X+r+4,Y+r+4,s]);s.bxy=P}
+      ctx.font='600 12.5px "Noto Serif SC","Songti SC",serif';
+      for(const [nm,[X,Y,fd]] of seen){ctx.globalAlpha=fd?0.4:1;const w=ctx.measureText(nm).width;let pos=null;for(const [dx,dy] of [[11,4.5],[-11-w,4.5],[-w/2,-11],[-w/2,21],[11,-7],[-11-w,-7],[11,16],[-11-w,16]]){const bb=[X+dx-2,Y+dy-12,X+dx+w+2,Y+dy+3];if(bb[0]<2||bb[2]>W-2||bb[1]<2||bb[3]>H-2||hit(bb))continue;pos=[X+dx,Y+dy];boxes.push(bb);break}
+        if(!pos)continue;ctx.lineWidth=3.5;ctx.strokeStyle=css.halo;ctx.strokeText(nm,pos[0],pos[1]);ctx.fillStyle=css.navy;ctx.fillText(nm,pos[0],pos[1])}
+      ctx.globalAlpha=1}
     for(const s of shown){const X=s.x*sc+tx,Y=ty-s.y*sc;if(X<-150||X>W+150||Y<-150||Y>H+150)continue;ctx.globalAlpha=stOf(s)==="fade"||(typeof LOCKED==="function"&&LOCKED(s.key))?0.3:1;
+      if(RT&&s.num){if(sel===s&&s.bxy){const [X0,Y0]=s.bxy;ctx.font='700 13px "Noto Serif SC","Songti SC",serif';const tw=ctx.measureText(s.t).width+14;let bb=null;for(const dx of [18,-18-tw])for(const dy of [-11,8]){const b=[X0+dx,Y0+dy-9,X0+dx+tw,Y0+dy+11];if(!bb&&b[0]>2&&b[2]<W-2&&b[1]>2&&b[3]<H-2&&!hit(b))bb=b}
+          if(bb){boxes.push(bb);ctx.fillStyle=s.rc;ctx.beginPath();ctx.roundRect?ctx.roundRect(bb[0],bb[1],tw,20,6):ctx.rect(bb[0],bb[1],tw,20);ctx.fill();ctx.fillStyle="#fff";ctx.fillText(s.t,bb[0]+7,bb[1]+14.5)}}continue}
       const im=vmIcon(s.id);ctx.font='600 12px "Noto Serif SC","Songti SC",serif';const tw=ctx.measureText(s.t).width+12;
       let iw=0,ih=0;if(im&&im.complete&&im.naturalWidth){const base=s.lod==="ov"?Math.min(140,W*0.36):Math.max(70,Math.min(110,70+(z-Z_OV)/40));const r=im.naturalHeight/im.naturalWidth;iw=r>1?base/r:base;ih=iw*r}
       const bw=Math.max(iw,tw),bh=ih+(ih?2:0)+18;
@@ -1824,9 +1844,9 @@ function leftPage(n){
   if(n.c.length){
     h+=filterBar(n);
     h+=vmS?`<div class="vm" data-vm="${n.id}"></div>`:n.img?imgMap(n):(!CFG.feat.photoNoMap||n.bg||n.c.some(c=>c.x!=null))?mapSVG(n)+lgHtml(n.lg):photo(n,false);
-    h+=`<div class="legend">${n.c.map((c,i)=>{const st=stateOf(n,c);if(st==="hide")return"";return `<button data-go="${c.id}" class="${st==="fade"?"fade":""}${tiered(n)&&c.star?" star":""}"><span class="n">${n.img?"·":String(i+1).padStart(2,"0")}</span><b>${esc(c.n)}${badge(n,c)?` <small>${badge(n,c)}</small>`:""}</b></button>`}).join("")}</div>`;
+    h+=`<div class="legend">${n.c.map((c,i)=>{const st=stateOf(n,c);if(st==="hide")return"";return `<button data-go="${c.id}" class="${st==="fade"?"fade":""}${tiered(n)&&c.star?" star":""}">${c.col&&!n.img?`<span class="n rc" style="background:${c.col}">${i+1}</span>`:`<span class="n">${n.img?"·":String(i+1).padStart(2,"0")}</span>`}<b>${esc(c.n)}${badge(n,c)?` <small>${badge(n,c)}</small>`:""}</b></button>`}).join("")}</div>`;
   } else if(vmS){h+=`<div class="vm" data-vm="${n.id}"></div>`+photo(n,true)}
-  else if(pp){h+=(n.tm?tmBlock(n):"")+(n.lm?lmBlock(n):"")+(n.rm?rmBlock(n):"")+(vmP?`<div class="vm" data-vm="${n.parent.id}" data-focus="${n.id}"></div>`:n.parent.air?imgMap(n.parent,n.id):mapSVG(n.parent,n.id))+`<div class="legend">${n.parent.c.map((c,i)=>`<button data-go="${c.id}" class="${c.id===n.id?"star":"fade"}"><span class="n">${String(i+1).padStart(2,"0")}</span><b>${esc(c.n)}</b></button>`).join("")}</div>`+photo(n,true)}
+  else if(pp){h+=(n.tm?tmBlock(n):"")+(n.lm?lmBlock(n):"")+(n.rm?rmBlock(n):"")+(vmP?`<div class="vm" data-vm="${n.parent.id}" data-focus="${n.id}"></div>`:n.parent.air?imgMap(n.parent,n.id):mapSVG(n.parent,n.id))+`<div class="legend">${n.parent.c.map((c,i)=>`<button data-go="${c.id}" class="${c.id===n.id?"star":"fade"}">${c.col?`<span class="n rc" style="background:${c.id===n.id?c.col:"var(--muted)"}">${i+1}</span>`:`<span class="n">${String(i+1).padStart(2,"0")}</span>`}<b>${esc(c.n)}</b></button>`).join("")}</div>`+photo(n,true)}
   else h+=photo(n,false);
   return h+`<span class="folio">${pg(n.page*2-1)}</span>`;
 }
@@ -2286,7 +2306,7 @@ function openBook(html){if(navigator.serviceWorker&&navigator.serviceWorker.cont
 document.addEventListener("submit",async e=>{const f=e.target.closest("[data-unlock]");if(!f)return;e.preventDefault();const b=f.querySelector("button"),er=f.querySelector(".lks-err");b.disabled=true;b.textContent="正在解锁…";er.textContent="";
   try{const h=await bookUnlock(f.querySelector("input").value);er.textContent="已解锁，正在打开完整版…";openBook(h)}catch(x){er.textContent=x.message||"解锁失败，请联网后再试";b.disabled=false;b.textContent="解锁"}});
 if(SMP&&SMP.lock){(async()=>{let c=null;try{c=localStorage.getItem(CFG.id+"-code")}catch(_){}if(!c)return;try{const h=await caches.open(CFG.id+"-book").then(x=>x.match("book.html"));if(h){location.replace("book.html");return}openBook(await bookUnlock(c))}catch(_){}})()}
-if(CFG.lockv){addEventListener("load",()=>setTimeout(async()=>{try{let c=localStorage.getItem(CFG.id+"-code");if(!c)return;const K=await (await fetch("keys.json",{cache:"no-cache"})).json();if(K.v===CFG.lockv)return;await bookUnlock(c,true);const t=document.createElement("div");t.className="bkupd";t.textContent="完整版有更新，下次打开时生效";document.body.appendChild(t);setTimeout(()=>t.remove(),5000)}catch(_){}},4000))}
+if(CFG.lockv){addEventListener("load",()=>setTimeout(async()=>{try{let c=localStorage.getItem(CFG.id+"-code");if(!c)return;const K=await (await fetch("keys.json",{cache:"no-cache"})).json();if(K.v===CFG.lockv)return;await bookUnlock(c,true);const t=document.createElement("div");t.className="bkupd";t.innerHTML='完整版已更新 <button type="button">立即刷新</button>';t.querySelector("button").onclick=()=>location.reload();document.body.appendChild(t);setTimeout(()=>t.remove(),20000)}catch(_){}},1500))}
 /* ---------- search ---------- */
 const q=$("#q"),res=$("#results");let hits=[],sel=0;
 function norm(s){return String(s||"").toLowerCase().replace(/[·・\s]/g,"")}
@@ -2435,6 +2455,6 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[data-dp]");if(
    if(still>=24||tries>200){if(!done){t.textContent="离线内容未能全部下载，联网时可正常使用";t.hidden=false;hide(5000)}return}
    if(!done&&tries>1){t.hidden=false;t.style.opacity=1;t.textContent="正在下载离线内容 "+Math.min(n,N)+" / "+N+"，请保持联网…"}
    setTimeout(ck,2500)}catch(e){t.hidden=true}};setTimeout(ck,1500)}).catch(()=>{});
- const CACHEV="671a5902d4";})}</script>
+ const CACHEV="cd7362bfe9";})}</script>
 </body>
 </html>
